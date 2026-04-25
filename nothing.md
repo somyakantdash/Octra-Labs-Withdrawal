@@ -29,8 +29,8 @@ then open http://127.0.0.1:8420 in your browser
 > ✅ After this, click the **“http://127.0.0.1:8420”** tab in Codespace and open in browser.
 > Import ur Old Octra Wallet through Seed Phrase or Pvt Key > Then Set 6 digit Pin
 > Click **“apps”** > Then Click **“bridge”** > Then Connect New Metamask Wallet & Bridge OCT to wOCT in ETH Chain (need $0.5 eth fees -- u can deposit in ur new wallet)
-> Then u Can Sell in [Uniswap](https://app.uniswap.org/explore/pools/ethereum/0x5eb459d3fc44f3f412ef43f93fa1e44ecb4ca9cb62a16bcbd94b5d0b834ff854)
+> Then u Can Sell in [Uniswap](https://app.uniswap.org/swap)
 
-CA(eth) - 0x5eb459d3fc44f3f412ef43f93fa1e44ecb4ca9cb62a16bcbd94b5d0b834ff854
+CA(eth) - 0x4647e1fE715c9e23959022C2416C71867F5a6E80
 
 Now Enjoy ur Free Profit
